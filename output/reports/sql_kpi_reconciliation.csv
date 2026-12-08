@@ -1,0 +1,14 @@
+metric,value_pandas,unit,value_sql,_merge,absolute_difference,status
+Average fraudulent transaction value,5577.638183098592,INR,5577.638183098591,both,9.094947017729282e-13,PASS
+Average legitimate transaction value,3782.762941217635,INR,3782.7629412176348,both,4.547473508864641e-13,PASS
+Average transaction value,3867.7203693333327,INR,3867.720369333333,both,4.547473508864641e-13,PASS
+Fraud prevalence,4.733333333333333,%,4.733333333333333,both,0.0,PASS
+Fraud value multiplier,1.4744878993932418,Times,1.4744878993932418,both,0.0,PASS
+Fraud value share,6.82593833376945,%,6.825938333769449,both,8.881784197001252e-16,PASS
+Fraud-associated transaction value,3960123.1100000003,INR,3960123.11,both,4.656612873077393e-10,PASS
+Fraudulent transactions,710.0,Count,710.0,both,0.0,PASS
+Legitimate transaction value,54055682.43000001,INR,54055682.43,both,7.450580596923828e-09,PASS
+Legitimate transactions,14290.0,Count,14290.0,both,0.0,PASS
+Total transaction value,58015805.53999999,INR,58015805.54,both,7.450580596923828e-09,PASS
+Total transactions,15000.0,Count,15000.0,both,0.0,PASS
+Unique customers,2198.0,Count,2198.0,both,0.0,PASS

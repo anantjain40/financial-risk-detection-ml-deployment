@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {
+      "amount": 200.0,
+      "channel": "mobile"
+    },
+    {
+      "amount": 1100.0,
+      "channel": "web"
+    },
+    {
+      "amount": 1900.0,
+      "channel": "pos"
+    },
+    {
+      "amount": 5000.0,
+      "channel": "unseen"
+    }
+  ]
+}

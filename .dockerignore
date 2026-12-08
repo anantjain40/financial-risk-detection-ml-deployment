@@ -1,0 +1,21 @@
+# Deny by default; allow only frozen inference release files.
+**
+!Dockerfile
+!.dockerignore
+!requirements-api.txt
+!api/
+api/**
+!api/__init__.py
+!api/main.py
+!api/schemas.py
+!api/inference.py
+!python/
+python/**
+!python/preprocessing.py
+!models/
+models/**
+!models/selected_pipeline.joblib
+!models/model_metadata.json
+!models/feature_schema.json
+!models/threshold_config.json
+!models/inference_reference.json

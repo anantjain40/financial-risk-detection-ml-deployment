@@ -1,0 +1,111 @@
+{
+  "overall_status": "PASS",
+  "qa_passed": 24,
+  "qa_total": 24,
+  "checks": [
+    {
+      "check": "Schema QA prerequisite passed",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen model hash correct",
+      "status": "PASS"
+    },
+    {
+      "check": "Startup health and model readiness",
+      "status": "PASS"
+    },
+    {
+      "check": "Root endpoint",
+      "status": "PASS"
+    },
+    {
+      "check": "Model metadata and exact policy",
+      "status": "PASS"
+    },
+    {
+      "check": "OpenAPI endpoint contract",
+      "status": "PASS"
+    },
+    {
+      "check": "Swagger HTML accessible",
+      "status": "PASS"
+    },
+    {
+      "check": "All 12 single requests successful",
+      "status": "PASS"
+    },
+    {
+      "check": "All 12 single scores and flags match",
+      "status": "PASS"
+    },
+    {
+      "check": "Batch response count and status",
+      "status": "PASS"
+    },
+    {
+      "check": "All 12 batch scores and flags match",
+      "status": "PASS"
+    },
+    {
+      "check": "Single and batch parity",
+      "status": "PASS"
+    },
+    {
+      "check": "Both review decisions represented",
+      "status": "PASS"
+    },
+    {
+      "check": "Same model instance reused",
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid amount returns 422",
+      "status": "PASS"
+    },
+    {
+      "check": "Extra target field returns 422",
+      "status": "PASS"
+    },
+    {
+      "check": "Empty and oversized batches return 422",
+      "status": "PASS"
+    },
+    {
+      "check": "100-record batch accepted",
+      "status": "PASS"
+    },
+    {
+      "check": "Wrong method returns 405",
+      "status": "PASS"
+    },
+    {
+      "check": "Unknown route returns 404",
+      "status": "PASS"
+    },
+    {
+      "check": "Lifecycle shutdown releases model",
+      "status": "PASS"
+    },
+    {
+      "check": "Failed startup health returns 503",
+      "status": "PASS"
+    },
+    {
+      "check": "Unavailable model refuses prediction and metadata",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen artifacts and test evidence unchanged",
+      "status": "PASS"
+    }
+  ],
+  "model_sha256": "956c2eeb8a43f56d76689119c6e2658b9d6a206d813ed456714e5254233dbb30",
+  "threshold": 0.6168869137763977,
+  "reference_cases": 12,
+  "single_max_abs_difference": 0.0,
+  "batch_max_abs_difference": 0.0,
+  "retraining_performed": false,
+  "new_test_predictions": 0,
+  "transport": "in-process TestClient; live HTTP pending"
+}

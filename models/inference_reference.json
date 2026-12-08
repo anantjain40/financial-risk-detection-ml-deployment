@@ -1,0 +1,237 @@
+{
+  "source_partition": "validation",
+  "model_sha256": "956c2eeb8a43f56d76689119c6e2658b9d6a206d813ed456714e5254233dbb30",
+  "threshold": 0.6168869137763977,
+  "relative_tolerance": 1e-06,
+  "absolute_tolerance": 1e-07,
+  "cases": [
+    {
+      "transaction_id": "T011641",
+      "input": {
+        "transaction_timestamp": "2026-08-21 12:42:04",
+        "transaction_amount": 1632.61,
+        "customer_account_age_days": 286,
+        "avg_transaction_amount_30d": 2202.55,
+        "transactions_last_24h": 0,
+        "failed_attempts_last_24h": 0,
+        "new_device_flag": 1,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "transfer",
+        "merchant_category": "travel",
+        "payment_channel": "web"
+      },
+      "expected_score": 0.6168052554130554,
+      "expected_flag": 0
+    },
+    {
+      "transaction_id": "T011823",
+      "input": {
+        "transaction_timestamp": "2026-08-24 21:38:28",
+        "transaction_amount": 16311.36,
+        "customer_account_age_days": 2197,
+        "avg_transaction_amount_30d": 6741.85,
+        "transactions_last_24h": 3,
+        "failed_attempts_last_24h": 0,
+        "new_device_flag": 1,
+        "international_transaction_flag": 1,
+        "location_mismatch_flag": 0,
+        "transaction_type": "purchase",
+        "merchant_category": "services",
+        "payment_channel": "mobile"
+      },
+      "expected_score": 0.6165899634361267,
+      "expected_flag": 0
+    },
+    {
+      "transaction_id": "T011097",
+      "input": {
+        "transaction_timestamp": "2026-08-10 19:38:42",
+        "transaction_amount": 2624.34,
+        "customer_account_age_days": 1456,
+        "avg_transaction_amount_30d": 1473.89,
+        "transactions_last_24h": 2,
+        "failed_attempts_last_24h": 0,
+        "new_device_flag": 1,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "purchase",
+        "merchant_category": "services",
+        "payment_channel": "pos"
+      },
+      "expected_score": 0.6160141229629517,
+      "expected_flag": 0
+    },
+    {
+      "transaction_id": "T011622",
+      "input": {
+        "transaction_timestamp": "2026-08-21 04:17:32",
+        "transaction_amount": 855.11,
+        "customer_account_age_days": 785,
+        "avg_transaction_amount_30d": 1221.14,
+        "transactions_last_24h": 0,
+        "failed_attempts_last_24h": 2,
+        "new_device_flag": 0,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "purchase",
+        "merchant_category": "services",
+        "payment_channel": "web"
+      },
+      "expected_score": 0.615922212600708,
+      "expected_flag": 0
+    },
+    {
+      "transaction_id": "T011812",
+      "input": {
+        "transaction_timestamp": "2026-08-24 16:01:08",
+        "transaction_amount": 5086.17,
+        "customer_account_age_days": 2422,
+        "avg_transaction_amount_30d": 1449.02,
+        "transactions_last_24h": 0,
+        "failed_attempts_last_24h": 0,
+        "new_device_flag": 1,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "transfer",
+        "merchant_category": "other",
+        "payment_channel": "mobile"
+      },
+      "expected_score": 0.6168869137763977,
+      "expected_flag": 1
+    },
+    {
+      "transaction_id": "T011048",
+      "input": {
+        "transaction_timestamp": "2026-08-10 01:20:20",
+        "transaction_amount": 5390.62,
+        "customer_account_age_days": 1478,
+        "avg_transaction_amount_30d": 2672.07,
+        "transactions_last_24h": 1,
+        "failed_attempts_last_24h": 3,
+        "new_device_flag": 0,
+        "international_transaction_flag": 1,
+        "location_mismatch_flag": 0,
+        "transaction_type": "transfer",
+        "merchant_category": "electronics",
+        "payment_channel": "pos"
+      },
+      "expected_score": 0.6186017394065857,
+      "expected_flag": 1
+    },
+    {
+      "transaction_id": "T012214",
+      "input": {
+        "transaction_timestamp": "2026-09-01 19:41:49",
+        "transaction_amount": 15968.47,
+        "customer_account_age_days": 580,
+        "avg_transaction_amount_30d": 3494.22,
+        "transactions_last_24h": 1,
+        "failed_attempts_last_24h": 0,
+        "new_device_flag": 0,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "transfer",
+        "merchant_category": "travel",
+        "payment_channel": "pos"
+      },
+      "expected_score": 0.6187336444854736,
+      "expected_flag": 1
+    },
+    {
+      "transaction_id": "T011654",
+      "input": {
+        "transaction_timestamp": "2026-08-21 16:09:51",
+        "transaction_amount": 1372.99,
+        "customer_account_age_days": 301,
+        "avg_transaction_amount_30d": 373.43,
+        "transactions_last_24h": 4,
+        "failed_attempts_last_24h": 1,
+        "new_device_flag": 0,
+        "international_transaction_flag": 1,
+        "location_mismatch_flag": 0,
+        "transaction_type": "purchase",
+        "merchant_category": "other",
+        "payment_channel": "pos"
+      },
+      "expected_score": 0.6189860105514526,
+      "expected_flag": 1
+    },
+    {
+      "transaction_id": "T010501",
+      "input": {
+        "transaction_timestamp": "2026-07-30 06:45:13",
+        "transaction_amount": 4662.78,
+        "customer_account_age_days": 444,
+        "avg_transaction_amount_30d": 1747.11,
+        "transactions_last_24h": 7,
+        "failed_attempts_last_24h": 3,
+        "new_device_flag": 0,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "purchase",
+        "merchant_category": "grocery",
+        "payment_channel": "web"
+      },
+      "expected_score": 0.6236647963523865,
+      "expected_flag": 1
+    },
+    {
+      "transaction_id": "T011250",
+      "input": {
+        "transaction_timestamp": "2026-08-13 07:38:35",
+        "transaction_amount": 17493.8,
+        "customer_account_age_days": 2555,
+        "avg_transaction_amount_30d": 5153.76,
+        "transactions_last_24h": 2,
+        "failed_attempts_last_24h": 0,
+        "new_device_flag": 0,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "purchase",
+        "merchant_category": "grocery",
+        "payment_channel": "mobile"
+      },
+      "expected_score": 0.4351653754711151,
+      "expected_flag": 0
+    },
+    {
+      "transaction_id": "T012000",
+      "input": {
+        "transaction_timestamp": "2026-08-28 04:29:04",
+        "transaction_amount": 94.05,
+        "customer_account_age_days": 1786,
+        "avg_transaction_amount_30d": 560.12,
+        "transactions_last_24h": 3,
+        "failed_attempts_last_24h": 0,
+        "new_device_flag": 0,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "transfer",
+        "merchant_category": "other",
+        "payment_channel": "mobile"
+      },
+      "expected_score": 0.5358610153198242,
+      "expected_flag": 0
+    },
+    {
+      "transaction_id": "T012750",
+      "input": {
+        "transaction_timestamp": "2026-09-13 07:56:41",
+        "transaction_amount": 12888.09,
+        "customer_account_age_days": 1542,
+        "avg_transaction_amount_30d": 1328.3,
+        "transactions_last_24h": 3,
+        "failed_attempts_last_24h": 1,
+        "new_device_flag": 0,
+        "international_transaction_flag": 0,
+        "location_mismatch_flag": 0,
+        "transaction_type": "purchase",
+        "merchant_category": "other",
+        "payment_channel": "pos"
+      },
+      "expected_score": 0.608547031879425,
+      "expected_flag": 0
+    }
+  ]
+}

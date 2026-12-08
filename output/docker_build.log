@@ -1,0 +1,177 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 2.21kB 0.1s done
+#1 DONE 0.2s
+
+#2 [internal] load metadata for docker.io/library/python@sha256:73aa5faee130c60da030e105ec971ccf57473fbd22ce73bd6fc9ba99a40b838d
+#2 DONE 2.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 448B 0.1s done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/9] FROM docker.io/library/python@sha256:73aa5faee130c60da030e105ec971ccf57473fbd22ce73bd6fc9ba99a40b838d
+#5 resolve docker.io/library/python@sha256:73aa5faee130c60da030e105ec971ccf57473fbd22ce73bd6fc9ba99a40b838d 0.1s done
+#5 DONE 0.1s
+
+#6 [2/9] WORKDIR /app
+#6 CACHED
+
+#4 [internal] load build context
+#4 transferring context: 75.21kB 0.3s done
+#4 DONE 1.2s
+
+#7 [3/9] RUN apt-get update     && apt-get install -y --no-install-recommends libgomp1=12.2.0-14+deb12u1     && rm -rf /var/lib/apt/lists/*
+#7 2.003 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#7 2.102 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#7 2.149 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#7 2.386 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#7 12.19 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#7 12.20 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [390 kB]
+#7 13.42 Fetched 9428 kB in 12s (808 kB/s)
+#7 13.42 Reading package lists...
+#7 14.16 Reading package lists...
+#7 14.96 Building dependency tree...
+#7 15.17 Reading state information...
+#7 15.46 The following NEW packages will be installed:
+#7 15.46   libgomp1
+#7 15.67 0 upgraded, 1 newly installed, 0 to remove and 11 not upgraded.
+#7 15.67 Need to get 116 kB of archives.
+#7 15.67 After this operation, 319 kB of additional disk space will be used.
+#7 15.67 Get:1 http://deb.debian.org/debian bookworm/main amd64 libgomp1 amd64 12.2.0-14+deb12u1 [116 kB]
+#7 16.02 debconf: delaying package configuration, since apt-utils is not installed
+#7 16.09 Fetched 116 kB in 0s (442 kB/s)
+#7 16.17 Selecting previously unselected package libgomp1:amd64.
+#7 16.17 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6645 files and directories currently installed.)
+#7 16.25 Preparing to unpack .../libgomp1_12.2.0-14+deb12u1_amd64.deb ...
+#7 16.28 Unpacking libgomp1:amd64 (12.2.0-14+deb12u1) ...
+#7 16.46 Setting up libgomp1:amd64 (12.2.0-14+deb12u1) ...
+#7 16.50 Processing triggers for libc-bin (2.36-9+deb12u14) ...
+#7 DONE 16.7s
+
+#8 [4/9] COPY requirements-api.txt ./
+#8 DONE 0.1s
+
+#9 [5/9] RUN python -m pip install --only-binary=:all: --no-cache-dir -r requirements-api.txt     && python -m pip check     && python -c "import platform; from importlib.metadata import version; from pathlib import Path; pins = [s.split('==') for s in Path('requirements-api.txt').read_text().splitlines() if s.strip() and not s.lstrip().startswith('#')]; assert platform.python_version() == '3.13.16'; assert len(pins) == 25; assert all(version(n) == v for n, v in pins); print('Linux runtime pin verification: 25/25 PASS')"
+#9 3.907 Collecting annotated-doc==0.0.7 (from -r requirements-api.txt (line 4))
+#9 4.180   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#9 4.245 Collecting annotated-types==0.8.0 (from -r requirements-api.txt (line 5))
+#9 4.284   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 4.377 Collecting anyio==4.16.0 (from -r requirements-api.txt (line 6))
+#9 4.413   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 4.482 Collecting click==8.5.1 (from -r requirements-api.txt (line 7))
+#9 4.515   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 4.581 Collecting cloudpickle==3.1.3 (from -r requirements-api.txt (line 8))
+#9 4.618   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+#9 4.751 Collecting fastapi==0.165.2 (from -r requirements-api.txt (line 9))
+#9 4.786   Downloading fastapi-0.165.2-py3-none-any.whl.metadata (27 kB)
+#9 4.855 Collecting h11==0.16.0 (from -r requirements-api.txt (line 10))
+#9 4.896   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 4.949 Collecting idna==3.21 (from -r requirements-api.txt (line 11))
+#9 4.984   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+#9 5.049 Collecting joblib==1.6.0 (from -r requirements-api.txt (line 12))
+#9 5.082   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+#9 5.216 Collecting narwhals==2.30.0 (from -r requirements-api.txt (line 13))
+#9 5.252   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+#9 5.877 Collecting numpy==2.5.5 (from -r requirements-api.txt (line 14))
+#9 5.912   Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#9 6.002 Collecting opentelemetry-api==1.46.1 (from -r requirements-api.txt (line 15))
+#9 6.035   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#9 6.560 Collecting pandas==3.1.1 (from -r requirements-api.txt (line 16))
+#9 6.596   Downloading pandas-3.1.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+#9 7.031 Collecting pydantic==2.14.4 (from -r requirements-api.txt (line 17))
+#9 7.077   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#9 10.16 Collecting pydantic-core==2.50.5 (from -r requirements-api.txt (line 18))
+#9 10.19   Downloading pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#9 10.26 Collecting python-dateutil==2.9.0.post0 (from -r requirements-api.txt (line 19))
+#9 10.29   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#9 10.71 Collecting scikit-learn==1.9.1 (from -r requirements-api.txt (line 20))
+#9 10.74   Downloading scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+#9 11.25 Collecting scipy==1.18.1 (from -r requirements-api.txt (line 21))
+#9 11.29   Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+#9 11.37 Collecting six==1.17.0 (from -r requirements-api.txt (line 22))
+#9 11.41   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#9 11.51 Collecting starlette==1.10.0 (from -r requirements-api.txt (line 23))
+#9 11.55   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#9 11.60 Collecting threadpoolctl==3.8.0 (from -r requirements-api.txt (line 24))
+#9 11.64   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+#9 11.72 Collecting typing-extensions==4.16.0 (from -r requirements-api.txt (line 25))
+#9 11.75   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 11.80 Collecting typing-inspection==0.4.5 (from -r requirements-api.txt (line 26))
+#9 11.83   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 11.97 Collecting uvicorn==0.55.0 (from -r requirements-api.txt (line 27))
+#9 12.00   Downloading uvicorn-0.55.0-py3-none-any.whl.metadata (6.8 kB)
+#9 12.07 Collecting xgboost-cpu==3.4.1 (from -r requirements-api.txt (line 28))
+#9 12.87   Downloading xgboost_cpu-3.4.1-py3-none-manylinux_2_28_x86_64.whl.metadata (2.5 kB)
+#9 12.99 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#9 13.02 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 13.06 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 13.14 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 13.21 Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+#9 13.24 Downloading fastapi-0.165.2-py3-none-any.whl (160 kB)
+#9 13.32 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 13.36 Downloading idna-3.21-py3-none-any.whl (69 kB)
+#9 13.41 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+#9 13.52 Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+#9 13.93 Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+#9 30.96    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 970.8 kB/s  0:00:16
+#9 31.00 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#9 31.09 Downloading pandas-3.1.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+#9 43.91    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 930.9 kB/s  0:00:12
+#9 43.95 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#9 44.60 Downloading pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#9 47.15    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 920.3 kB/s  0:00:02
+#9 47.18 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#9 47.41 Downloading scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.1 MB)
+#9 58.15    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.1/9.1 MB 920.4 kB/s  0:00:09
+#9 58.20 Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+#9 93.18    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 1.1 MB/s  0:00:34
+#9 93.22 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#9 93.26 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#9 93.37 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+#9 93.43 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 93.50 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 93.54 Downloading uvicorn-0.55.0-py3-none-any.whl (87 kB)
+#9 93.65 Downloading xgboost_cpu-3.4.1-py3-none-manylinux_2_28_x86_64.whl (5.8 MB)
+#9 98.88    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.8/5.8 MB 1.1 MB/s  0:00:05
+#9 99.57 Installing collected packages: typing-extensions, threadpoolctl, six, numpy, narwhals, idna, h11, cloudpickle, click, annotated-types, annotated-doc, uvicorn, typing-inspection, scipy, python-dateutil, pydantic-core, opentelemetry-api, joblib, anyio, xgboost-cpu, starlette, scikit-learn, pydantic, pandas, fastapi
+#9 121.9 
+#9 121.9 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 cloudpickle-3.1.3 fastapi-0.165.2 h11-0.16.0 idna-3.21 joblib-1.6.0 narwhals-2.30.0 numpy-2.5.5 opentelemetry-api-1.46.1 pandas-3.1.1 pydantic-2.14.4 pydantic-core-2.50.5 python-dateutil-2.9.0.post0 scikit-learn-1.9.1 scipy-1.18.1 six-1.17.0 starlette-1.10.0 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.55.0 xgboost-cpu-3.4.1
+#9 121.9 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 121.9 
+#9 121.9 [notice] A new release of pip is available: 26.2.1 -> 26.3
+#9 121.9 [notice] To update, run: pip install --upgrade pip
+#9 123.3 No broken requirements found.
+#9 123.8 Linux runtime pin verification: 25/25 PASS
+#9 DONE 124.0s
+
+#10 [6/9] COPY api/__init__.py api/main.py api/schemas.py api/inference.py ./api/
+#10 DONE 0.3s
+
+#11 [7/9] COPY python/preprocessing.py ./python/
+#11 DONE 0.1s
+
+#12 [8/9] COPY models/selected_pipeline.joblib models/model_metadata.json models/feature_schema.json models/threshold_config.json models/inference_reference.json ./models/
+#12 DONE 0.2s
+
+#13 [9/9] RUN python -c "import hashlib; from pathlib import Path; assert hashlib.sha256(Path('models/selected_pipeline.joblib').read_bytes()).hexdigest() == '956c2eeb8a43f56d76689119c6e2658b9d6a206d813ed456714e5254233dbb30'; print('Frozen model checksum: PASS')"     && groupadd --gid 10001 appuser     && useradd --uid 10001 --gid 10001 --no-create-home --shell /usr/sbin/nologin appuser
+#13 0.670 Frozen model checksum: PASS
+#13 DONE 0.9s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 18.7s done
+#14 exporting manifest sha256:4cae297d2141d1681f0b0c4791905f14aa395adcba65adad5d5052fd76abd49c 0.0s done
+#14 exporting config sha256:a32bcf397e529d8627ea390b530e1ba79f71c2ede4ce92b383cfaa83968381d7 0.0s done
+#14 exporting attestation manifest sha256:386beec7a9810fa6e44c1d269f38a5c4c6ad101d31cfedcd10ff7e264e198d3a
+#14 exporting attestation manifest sha256:386beec7a9810fa6e44c1d269f38a5c4c6ad101d31cfedcd10ff7e264e198d3a 0.1s done
+#14 exporting manifest list sha256:801e54712f43328bc2f559ba3dc00786b81f0fb962ea12c566a5e6fd8366e6b0 0.0s done
+#14 naming to docker.io/library/financial-risk-api:1.0.0
+#14 naming to docker.io/library/financial-risk-api:1.0.0 0.0s done
+#14 unpacking to docker.io/library/financial-risk-api:1.0.0
+#14 unpacking to docker.io/library/financial-risk-api:1.0.0 7.7s done
+#14 DONE 26.8s

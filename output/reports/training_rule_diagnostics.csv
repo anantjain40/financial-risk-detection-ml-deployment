@@ -1,0 +1,3 @@
+strategy,tn,fp,fn,tp,accuracy_pct,precision_pct,recall_pct,specificity_pct,f1_score,balanced_accuracy_pct,review_transactions,review_rate_pct,fraud_value_flagged
+Always legitimate,9994,0,506,0,95.18095238095238,0.0,0.0,100.0,0.0,50.0,0,0.0,0.0
+Location mismatch rule,9484,510,442,64,90.93333333333334,11.149825783972126,12.648221343873518,94.89693816289774,0.11851851851851852,53.77257975338563,574,5.466666666666667,340524.22000000003

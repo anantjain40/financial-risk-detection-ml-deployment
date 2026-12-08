@@ -1,0 +1,4 @@
+model_family,train_rows,validation_rows,numeric_features,one_hot_features,output_features,scaled_numeric,qa_passed
+logistic,10500,2250,10,36,46,True,8
+xgboost,10500,2250,10,36,46,False,8
+isolation,10500,2250,10,36,46,False,8

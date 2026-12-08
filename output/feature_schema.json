@@ -1,0 +1,64 @@
+{
+  "raw_input_columns": [
+    "transaction_timestamp",
+    "transaction_amount",
+    "customer_account_age_days",
+    "avg_transaction_amount_30d",
+    "transactions_last_24h",
+    "failed_attempts_last_24h",
+    "new_device_flag",
+    "international_transaction_flag",
+    "location_mismatch_flag",
+    "transaction_type",
+    "merchant_category",
+    "payment_channel"
+  ],
+  "numeric_features": [
+    "transaction_amount",
+    "customer_account_age_days",
+    "avg_transaction_amount_30d",
+    "transactions_last_24h",
+    "failed_attempts_last_24h",
+    "new_device_flag",
+    "international_transaction_flag",
+    "location_mismatch_flag",
+    "amount_ratio",
+    "is_weekend"
+  ],
+  "categorical_features": [
+    "transaction_type",
+    "merchant_category",
+    "payment_channel",
+    "transaction_hour"
+  ],
+  "model_features": [
+    "transaction_amount",
+    "customer_account_age_days",
+    "avg_transaction_amount_30d",
+    "transactions_last_24h",
+    "failed_attempts_last_24h",
+    "new_device_flag",
+    "international_transaction_flag",
+    "location_mismatch_flag",
+    "amount_ratio",
+    "is_weekend",
+    "transaction_type",
+    "merchant_category",
+    "payment_channel",
+    "transaction_hour"
+  ],
+  "excluded_columns": [
+    "customer_id",
+    "device_type",
+    "fraud_associated_value",
+    "is_fraud",
+    "transaction_id",
+    "transaction_timestamp"
+  ],
+  "raw_input_count": 12,
+  "engineered_feature_count": 14,
+  "timestamp_assumption": "Timezone-naive simulated timestamps",
+  "qa_passed": 19,
+  "qa_total": 19,
+  "overall_status": "PASS"
+}

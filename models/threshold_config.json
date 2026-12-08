@@ -1,0 +1,9 @@
+{
+  "threshold": 0.6168869137763977,
+  "comparator": ">=",
+  "positive_class": 1,
+  "review_rate_limit": 0.08,
+  "review_cost_inr": 50,
+  "missed_case_cost_inr": 1000,
+  "capacity_note": "Validation target, not a guaranteed live review cap."
+}

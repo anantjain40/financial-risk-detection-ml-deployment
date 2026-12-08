@@ -1,0 +1,41 @@
+{
+  "overall_status": "PASS",
+  "qa_passed": 20,
+  "qa_total": 20,
+  "checks": {
+    "Selection and held-out QA passed": true,
+    "Frozen candidate and exact policy": true,
+    "Original frozen model checksum": true,
+    "Policy and test receipt linked": true,
+    "Source dataset unchanged": true,
+    "Original held-out score cache unchanged": true,
+    "Run lineage reconciled": true,
+    "Actual held-out business metrics reconcile": true,
+    "Feature schema verified": true,
+    "Dependency locks unchanged": true,
+    "Windows inference versions match freeze": true,
+    "Shared Linux inference versions match": true,
+    "Validation-only reference population": true,
+    "Complete fitted pipeline and positive class": true,
+    "Encoded feature schema reconciles": true,
+    "Exact full validation replay fingerprint": true,
+    "Twelve validation reference cases and both decisions": true,
+    "Portable deployment metadata created": true,
+    "Fresh interpreter batch and single-row parity": true,
+    "Frozen inputs and test evidence unchanged": true
+  },
+  "model_sha256": "956c2eeb8a43f56d76689119c6e2658b9d6a206d813ed456714e5254233dbb30",
+  "metadata_sha256": "e712336e29d42bdbe406d1442924eb7bc6b96a05a5bcd4724bd938b0a0fb7925",
+  "threshold": 0.6168869137763977,
+  "fresh_process": {
+    "status": "PASS",
+    "cases": 12,
+    "batch_max_abs_difference": 0.0,
+    "single_max_abs_difference": 0.0,
+    "batch_flags_match": true,
+    "single_flags_match": true
+  },
+  "new_test_predictions": 0,
+  "retraining_performed": false,
+  "phase4_api_docker_parity": "PENDING"
+}

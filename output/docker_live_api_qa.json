@@ -1,0 +1,278 @@
+{
+  "overall_status": "PASS",
+  "qa_passed": 18,
+  "qa_total": 18,
+  "checks": [
+    {
+      "check": "Frozen local model and validation references",
+      "status": "PASS"
+    },
+    {
+      "check": "Live health and readiness",
+      "status": "PASS"
+    },
+    {
+      "check": "Live root endpoint",
+      "status": "PASS"
+    },
+    {
+      "check": "Live model identity and frozen threshold",
+      "status": "PASS"
+    },
+    {
+      "check": "Live OpenAPI contract",
+      "status": "PASS"
+    },
+    {
+      "check": "Live Swagger HTML",
+      "status": "PASS"
+    },
+    {
+      "check": "All 12 live single scores and decisions match",
+      "status": "PASS"
+    },
+    {
+      "check": "Live batch count and order",
+      "status": "PASS"
+    },
+    {
+      "check": "Live single and batch numerical parity",
+      "status": "PASS"
+    },
+    {
+      "check": "Both review decisions observed",
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid transaction_amount rejected with 422",
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid is_fraud rejected with 422",
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid payment_channel rejected with 422",
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid new_device_flag rejected with 422",
+      "status": "PASS"
+    },
+    {
+      "check": "Live 100-record batch accepted",
+      "status": "PASS"
+    },
+    {
+      "check": "Live empty and oversized batches rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Live HTTP routing errors correct",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen artifacts and held-out evidence unchanged",
+      "status": "PASS"
+    }
+  ],
+  "target": "docker",
+  "url": "http://127.0.0.1:8001",
+  "model_sha256": "956c2eeb8a43f56d76689119c6e2658b9d6a206d813ed456714e5254233dbb30",
+  "threshold": 0.6168869137763977,
+  "reference_cases": 12,
+  "single_max_abs_difference": 0.0,
+  "batch_max_abs_difference": 0.0,
+  "single_latency_ms": [
+    266.42240000364836,
+    18.42910000414122,
+    62.63610000314657,
+    61.323799993260764,
+    62.120900009176694,
+    66.76010000228416,
+    128.55259999923874,
+    17.48090000182856,
+    64.46190000860952,
+    61.20379999629222,
+    81.12599999003578,
+    94.10599998955149
+  ],
+  "median_single_latency_ms": 63.54900000587804,
+  "max_single_latency_ms": 266.42240000364836,
+  "batch_12_latency_ms": 66.88719999510795,
+  "latency_scope": "12 sequential warmed local HTTP calls; not a load test or SLA",
+  "retraining_performed": false,
+  "new_test_predictions": 0,
+  "reference_predictions": [
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6168052554130554,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6165899634361267,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6160141229629517,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.615922212600708,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6168869137763977,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6186017394065857,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6187336444854736,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6189860105514526,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6236647963523865,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.4351653754711151,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.5358610153198242,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.608547031879425,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    }
+  ],
+  "batch_predictions": [
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6168052554130554,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6165899634361267,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6160141229629517,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.615922212600708,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6168869137763977,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6186017394065857,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6187336444854736,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6189860105514526,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.6236647963523865,
+      "threshold": 0.6168869137763977,
+      "review_required": true,
+      "decision": "FLAG_FOR_REVIEW"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.4351653754711151,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.5358610153198242,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    },
+    {
+      "model_version": "1.0.0",
+      "risk_score": 0.608547031879425,
+      "threshold": 0.6168869137763977,
+      "review_required": false,
+      "decision": "NO_REVIEW_FLAG"
+    }
+  ]
+}

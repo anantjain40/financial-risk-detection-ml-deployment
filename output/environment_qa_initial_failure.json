@@ -1,0 +1,122 @@
+{
+  "project": "Project 13",
+  "generated_at": "2026-12-06T16:53:55.227990+00:00",
+  "python_version": "3.13.16",
+  "python_executable": "C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "total_test_groups": 12,
+  "passed": 11,
+  "failed": 1,
+  "overall_status": "FAIL",
+  "docker_status": "PENDING_SEPARATE_PREFLIGHT",
+  "results": [
+    {
+      "check_id": "QA-01",
+      "description": "Python and pinned dependencies",
+      "status": "PASS",
+      "duration_seconds": 1.95,
+      "return_code": 0,
+      "stdout": "No broken requirements found.\nPython: 3.13.16\nExecutable: C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Scripts\\python.exe\nPinned package versions verified: 172/172\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-02",
+      "description": "NumPy and SciPy",
+      "status": "PASS",
+      "duration_seconds": 4.6,
+      "return_code": 0,
+      "stdout": "NumPy: 2.5.5\nSciPy: 1.18.1\nMatrix determinant: 10.000000000000002\nScientific calculations verified\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-03",
+      "description": "Pandas and PyArrow",
+      "status": "PASS",
+      "duration_seconds": 9.15,
+      "return_code": 0,
+      "stdout": "Pandas: 3.1.1\nPyArrow: 26.0.1\nCSV and Parquet round-trip: PASS\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-04",
+      "description": "scikit-learn preprocessing and training",
+      "status": "PASS",
+      "duration_seconds": 8.92,
+      "return_code": 0,
+      "stdout": "scikit-learn: 1.9.1\nColumnTransformer: PASS\nStandardScaler: PASS\nOneHotEncoder: PASS\nLogistic Regression: PASS\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-05",
+      "description": "XGBoost native runtime",
+      "status": "PASS",
+      "duration_seconds": 4.55,
+      "return_code": 0,
+      "stdout": "XGBoost: 3.4.1\nCPU model training: PASS\nNative runtime execution: PASS\nSerialization parity: PASS\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-06",
+      "description": "Isolation Forest",
+      "status": "PASS",
+      "duration_seconds": 4.36,
+      "return_code": 0,
+      "stdout": "Isolation Forest training: PASS\nNormal median score: -0.4443962321612618\nUnusual observation score: -0.755501503357851\nAnomaly score verification: PASS\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-07",
+      "description": "Joblib serialization",
+      "status": "PASS",
+      "duration_seconds": 2.42,
+      "return_code": 0,
+      "stdout": "Joblib: 1.6.0\nPipeline serialization: PASS\nPipeline deserialization: PASS\nPrediction parity: PASS\nMaximum difference: 0.0\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-08",
+      "description": "MLflow tracking and artifacts",
+      "status": "FAIL",
+      "duration_seconds": 6.52,
+      "return_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\python\\environment_qa.py\", line 1044, in <module>\n    CHECKS[check_id][1](work_directory)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\python\\environment_qa.py\", line 394, in qa_mlflow\n    experiment_id = mlflow.create_experiment(\n        \"project_13_smoke_test\",\n        artifact_location=artifacts.as_uri()\n    )\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\tracking\\fluent.py\", line 2368, in create_experiment\n    client = MlflowClient()\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\tracking\\client.py\", line 278, in __init__\n    self._tracking_client = TrackingServiceClient(final_tracking_uri)\n                            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\tracking\\_tracking_service\\client.py\", line 98, in __init__\n    self.store\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\tracking\\_tracking_service\\client.py\", line 102, in store\n    return utils._get_store(self.tracking_uri)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\tracking\\_tracking_service\\utils.py\", line 266, in _get_store\n    return _tracking_store_registry.get_store(store_uri, artifact_uri)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\tracking\\_tracking_service\\registry.py\", line 45, in get_store\n    return self._get_store_with_resolved_uri(resolved_store_uri, artifact_uri)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\tracking\\_tracking_service\\registry.py\", line 56, in _get_store_with_resolved_uri\n    return builder(store_uri=resolved_store_uri, artifact_uri=artifact_uri)\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\tracking\\_tracking_service\\utils.py\", line 184, in _get_sqlalchemy_store\n    from mlflow.store.tracking.sqlalchemy_store import SqlAlchemyStore\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\mlflow\\store\\tracking\\sqlalchemy_store.py\", line 20, in <module>\n    import sqlalchemy\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\sqlalchemy\\__init__.py\", line 12, in <module>\n    from . import util as _util\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\sqlalchemy\\util\\__init__.py\", line 14, in <module>\n    from ._collections import coerce_generator_arg as coerce_generator_arg\n  File \"C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\sqlalchemy\\util\\_collections.py\", line 41, in <module>\n    from ._collections_cy import IdentitySet as IdentitySet\nImportError: DLL load failed while importing _collections_cy: An Application Control policy has blocked this file.\n"
+    },
+    {
+      "check_id": "QA-09",
+      "description": "Matplotlib",
+      "status": "PASS",
+      "duration_seconds": 1.71,
+      "return_code": 0,
+      "stdout": "Matplotlib: 3.11.2\nPNG generation: PASS\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-10",
+      "description": "FastAPI, Pydantic, HTTPX and Uvicorn",
+      "status": "PASS",
+      "duration_seconds": 5.3,
+      "return_code": 0,
+      "stdout": "FastAPI: 0.165.2\nPydantic: 2.14.4\nHTTPX: 0.29.0\nUvicorn: 0.55.0\nValid API request: PASS\nInvalid request rejection: PASS\nOpenAPI schema: PASS\nSwagger documentation route: PASS\nLive HTTP server: PASS\nAPI prediction parity: PASS\n",
+      "stderr": "C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\n"
+    },
+    {
+      "check_id": "QA-11",
+      "description": "pytest execution",
+      "status": "PASS",
+      "duration_seconds": 1.8,
+      "return_code": 0,
+      "stdout": "..                                                                       [100%]\n2 passed in 0.02s\npytest: 9.2.0\nAutomated test execution: PASS\n",
+      "stderr": ""
+    },
+    {
+      "check_id": "QA-12",
+      "description": "Jupyter kernel execution",
+      "status": "PASS",
+      "duration_seconds": 6.3,
+      "return_code": 0,
+      "stdout": "Jupyter: 1.1.1\nipykernel: 7.4.0\nRegistered kernel: financial-risk-detection-ml-deployment\nKernel executable: C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Scripts\\python.exe\nActual notebook execution: PASS\n",
+      "stderr": "C:\\Users\\dell\\Projects\\financial-risk-detection-ml-deployment\\.venv\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n  self._get_loop()\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n"
+    }
+  ]
+}

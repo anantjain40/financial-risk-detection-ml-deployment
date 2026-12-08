@@ -1,0 +1,15 @@
+check,status
+Seven training months,PASS
+All 24 hours represented,PASS
+Monthly transaction counts reconciled,PASS
+Hourly transaction counts reconciled,PASS
+Monthly fraud counts reconciled,PASS
+Hourly fraud counts reconciled,PASS
+Monthly transaction value reconciled,PASS
+Hourly transaction value reconciled,PASS
+Monthly fraud value reconciled,PASS
+Hourly fraud value reconciled,PASS
+Monthly fraud rates valid,PASS
+Hourly fraud rates valid,PASS
+Monthly risk lifts finite,PASS
+Hourly risk lifts finite,PASS

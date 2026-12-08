@@ -1,0 +1,11 @@
+﻿{
+    "package":  "SQLAlchemy",
+    "version":  "2.1.10",
+    "distribution":  "sqlalchemy-2.1.10-py3-none-any.whl",
+    "sha256":  "36e0fa81c6913ea27d3d7785a9ee93e3d136563cb70b24b87286de3cd37cf12c",
+    "reason":  "Windows Application Control blocked compiled extension",
+    "replacement":  "Official PyPI pure-Python wheel",
+    "other_dependencies_modified":  false,
+    "security_settings_modified":  false,
+    "recovery_status":  "PASS"
+}

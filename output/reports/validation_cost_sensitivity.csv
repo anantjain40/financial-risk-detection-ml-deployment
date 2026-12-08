@@ -1,0 +1,4 @@
+scenario,review_cost_inr,missed_case_cost_inr,fixed_selected_candidate,fixed_policy_cost_inr,validation_scenario_best_candidate,validation_scenario_best_threshold,validation_scenario_best_cost_inr
+lower_missed_cost,50,500,xgb_weighted,43900,xgb_weighted,0.6308221220970154,43600
+base,50,1000,xgb_weighted,78900,xgb_weighted,0.6168869137763977,78900
+higher_missed_cost,50,2000,xgb_weighted,148900,xgb_weighted,0.6168869137763977,148900

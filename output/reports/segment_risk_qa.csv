@@ -1,0 +1,9 @@
+check,status
+All dimensions present,PASS
+Transaction counts reconciled,PASS
+Fraud counts reconciled,PASS
+Transaction values reconciled,PASS
+Fraud values reconciled,PASS
+Valid fraud rates,PASS
+Valid risk lift,PASS
+Volume eligibility correct,PASS

@@ -1,0 +1,105 @@
+{
+  "overall_status": "PASS",
+  "qa_passed": 24,
+  "qa_total": 24,
+  "pydantic_version": "2.14.4",
+  "checks": [
+    {
+      "check": "Exactly 12 raw fields in frozen order",
+      "status": "PASS"
+    },
+    {
+      "check": "All 12 input fields required",
+      "status": "PASS"
+    },
+    {
+      "check": "All 12 validation references accepted",
+      "status": "PASS"
+    },
+    {
+      "check": "Reference numeric and categorical values preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "ISO T separator accepted and normalized",
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid calendar date rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Timezone-aware timestamp rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Missing required field rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Target and identifiers rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Negative and zero amount rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Zero historical average rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Non-finite amounts rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Numeric strings and boolean amounts rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Negative count rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Fractional counts rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Malformed binary flags rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Unknown categories rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Empty batch rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "100-record batch accepted",
+      "status": "PASS"
+    },
+    {
+      "check": "Oversized batch rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid member rejects batch",
+      "status": "PASS"
+    },
+    {
+      "check": "Both response decisions and exact boundary accepted",
+      "status": "PASS"
+    },
+    {
+      "check": "Inconsistent decision rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Batch response count reconciled",
+      "status": "PASS"
+    }
+  ],
+  "model_scoring_performed": false
+}

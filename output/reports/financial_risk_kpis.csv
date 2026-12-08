@@ -1,0 +1,14 @@
+metric,value,unit
+Total transactions,15000.0,Count
+Legitimate transactions,14290.0,Count
+Fraudulent transactions,710.0,Count
+Unique customers,2198.0,Count
+Fraud prevalence,4.733333333333333,%
+Total transaction value,58015805.53999999,INR
+Legitimate transaction value,54055682.43000001,INR
+Fraud-associated transaction value,3960123.1100000003,INR
+Fraud value share,6.82593833376945,%
+Average transaction value,3867.7203693333327,INR
+Average fraudulent transaction value,5577.638183098592,INR
+Average legitimate transaction value,3782.762941217635,INR
+Fraud value multiplier,1.4744878993932418,Times

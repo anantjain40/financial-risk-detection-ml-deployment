@@ -1,0 +1,3 @@
+environment,median_single_ms,max_single_ms,batch_12_ms,effective_batch_records_per_sec,single_max_abs_difference,batch_max_abs_difference
+windows,34.31704999820795,165.97870000987314,55.21720000251662,217.32358756787883,0.0,0.0
+docker,63.54900000587804,266.42240000364836,66.88719999510795,179.4065232343059,0.0,0.0

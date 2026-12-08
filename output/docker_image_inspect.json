@@ -1,0 +1,93 @@
+[
+    {
+        "Id": "sha256:801e54712f43328bc2f559ba3dc00786b81f0fb962ea12c566a5e6fd8366e6b0",
+        "RepoTags": [
+            "financial-risk-api:1.0.0"
+        ],
+        "RepoDigests": [
+            "financial-risk-api@sha256:801e54712f43328bc2f559ba3dc00786b81f0fb962ea12c566a5e6fd8366e6b0"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-08T04:54:14.372655933Z",
+        "Config": {
+            "User": "10001:10001",
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.13.16",
+                "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "PIP_NO_CACHE_DIR=1",
+                "OMP_NUM_THREADS=2",
+                "OPENBLAS_NUM_THREADS=2",
+                "MKL_NUM_THREADS=2"
+            ],
+            "Cmd": [
+                "python",
+                "-m",
+                "uvicorn",
+                "api.main:app",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000",
+                "--workers",
+                "1"
+            ],
+            "WorkingDir": "/app",
+            "ArgsEscaped": true,
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python",
+                    "-c",
+                    "import json, urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3); assert json.load(r)=={'status':'healthy','model_loaded':True,'model_version':'1.0.0'}"
+                ],
+                "Interval": 15000000000,
+                "Timeout": 5000000000,
+                "StartPeriod": 30000000000,
+                "Retries": 3
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 699375751,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:9b35de7893378218e365c34c2c735fb0032a859112fb7345ca8ea73f9aa1db70",
+                "sha256:f9dbf02cb5294924e34515fbf7c778b256a89e6a4102a0b9bdbeb17929b31f1e",
+                "sha256:fee81a38b8bbdee72c1f0705ffd06a73a2f00a0dac7e38a022e727d7c53f7348",
+                "sha256:bb4d29f774d00a7287114a62a561e2e03066b270b05cd7536d0d96a4f8fdee6e",
+                "sha256:21fec33c21e4abfc747685b80f66c72af3b8c24ca885a5f3ca20b39f66c63cf6",
+                "sha256:9c84b5916a041ee889a9c4feb51c85e4fc0d3100d2a5ad256c341e3f6368830c",
+                "sha256:573921035c091c71a0b9897409db56a6c47ce85f32842bd8aa787546442d1ca0",
+                "sha256:c0d94dd7a8688909db20dee0cc9a74a84a16d59b8b7238bf314e5fb61f977b3f",
+                "sha256:bef5ad6e3eb2d9310174d0d4ef64da441b40c7425f9642a4ff110ce1b68f0e83",
+                "sha256:4341fbe1d615d965f7b074afbc23388dd88a49f2ab69c141da5b5fae5f2a056e",
+                "sha256:b4cae5d04d3986d8265f9d2abf53fc5ee4ff631e53b831d3285caefa28fa8ce8",
+                "sha256:a593dbded1a2bf7be233a60fe26f9ccb6ab0eb3c96fc36ae0cc041d9d5e5d5ea"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-08T04:54:33.349696585Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:801e54712f43328bc2f559ba3dc00786b81f0fb962ea12c566a5e6fd8366e6b0",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "l2pnj805irizji1cs1sjvsgtr",
+                    "CreatedAt": "2026-12-08T04:54:41.084940556Z"
+                }
+            ]
+        }
+    }
+]

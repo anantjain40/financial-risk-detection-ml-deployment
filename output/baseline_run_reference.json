@@ -1,0 +1,23 @@
+{
+  "experiment_id": "1",
+  "run_id": "a1addcf8288e4c99aba3aeef62f5b13b",
+  "run_key": "c8249525a2772f7ee25ef49ec75e63691561806ece40b570b32ffbf7710c0a4b",
+  "metrics": {
+    "average_precision": 0.044,
+    "roc_auc": 0.5,
+    "accuracy": 0.956,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "balanced_accuracy": 0.5,
+    "review_rate": 0.0,
+    "validation_prevalence": 0.044,
+    "tn": 2151,
+    "fp": 0,
+    "fn": 99,
+    "tp": 0
+  },
+  "qa_passed": 14,
+  "qa_total": 14,
+  "overall_status": "PASS"
+}

@@ -1,0 +1,47 @@
+# Local environments and editor/cache files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials and private material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+**/interview_guide*
+**/*development_archive.ipynb
+
+# Local MLflow store; saved run references, figures and screenshots stay public
+/experiments/*
+!/experiments/.gitkeep
+mlruns/
+mlartifacts/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Temporary files and exports; retain canonical QA logs used by offline audit
+/output/tmp/
+/models/tmp/
+*.tmp
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.whl

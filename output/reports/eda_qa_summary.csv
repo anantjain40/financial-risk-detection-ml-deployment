@@ -1,0 +1,5 @@
+qa_group,passed,total,status
+Financial KPI QA,6,6,PASS
+Segment analysis QA,8,8,PASS
+Temporal analysis QA,14,14,PASS
+Visualization file QA,6,6,PASS

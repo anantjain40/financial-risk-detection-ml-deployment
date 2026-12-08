@@ -1,0 +1,8 @@
+# Byte-exact frozen release: do not normalize line endings on add or checkout.
+# Applies to data, Python sources, notebook, locks, metadata and evidence.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.joblib binary

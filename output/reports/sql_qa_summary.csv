@@ -1,0 +1,5 @@
+group,passed,total,status
+Full-dataset KPIs,13,13,PASS
+Training risk segments,37,37,PASS
+Training monthly periods,7,7,PASS
+Training hourly periods,24,24,PASS

@@ -1,0 +1,33 @@
+{
+  "overall_status": "PASS",
+  "qa_passed": 41,
+  "qa_total": 41,
+  "notebook_cells": 30,
+  "executed_code_cells": 14,
+  "execution_counts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "error_outputs": 0,
+  "protected_files": 201,
+  "protected_files_unchanged": true,
+  "notebook_sha256": "c57bb0522594a04b07e882c3d293a3134bfe62da0ac39e6e2328a16443f8e8d5",
+  "fresh_kernel": true,
+  "python": "3.13.16",
+  "retraining_performed": false,
+  "new_test_predictions": 0,
+  "new_mlflow_runs": 0,
+  "scope": "Read-only release replay; historical API/Docker evidence, no live servers required."
+}
